@@ -1,0 +1,5 @@
+MariaDB [(none)]> source C:/Users/User/Desktop/lab5/lab5_2/lab5_exercice.sql;
+Database changed
+Empty set (0.008 sec)
+
+MariaDB [bibliotheque]> exit
